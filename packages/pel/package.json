@@ -23,7 +23,7 @@
   "license": "MIT",
   "dependencies": {
     "@openade/common": "file:../common",
-    "express": "^5.1.0",
+    "express": "^5.2.0",
     "uuid": "^13.0.0"
   },
   "peerDependencies": {
