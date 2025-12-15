@@ -61,7 +61,7 @@
   },
   "homepage": "https://github.com/nopos-it/openade#readme",
   "devDependencies": {
-    "@eslint/js": "^9.39.1",
+    "@eslint/js": "^9.39.2",
     "eslint": "^9.39.1",
     "globals": "^16.5.0",
     "typescript-eslint": "^8.48.0",
